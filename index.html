@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miami Strong — Training, Sauna &amp; Pool Club, Downtown Miami</title>
+<meta name="description" content="Miami Strong is a members-only training, sauna and pool club at 1830 N Bayshore Dr, Miami. Indoor training, outdoor sessions, sauna, pool and full accessibility.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <a href="tel:+17867468112" class="topbar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>+1 786-746-8112</span>
+    </a>
+    <span class="topbar-item topbar-address">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>1830 N Bayshore Dr CP-1, Miami, FL 33132</span>
+    </span>
+    <span class="topbar-item topbar-badge">Membership required &middot; Wheelchair accessible</span>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">MS</span>
+      <span class="brand-word">MIAMI<em>STRONG</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#amenities">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#access">Access</a>
+      <a href="#payments">Membership</a>
+      <a href="#location">Location</a>
+    </nav>
+
+    <a href="#location" class="btn btn-primary nav-cta">Join the club</a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-scene" aria-hidden="true">
+    <div class="hero-sun"></div>
+    <svg class="hero-waves" viewBox="0 0 1440 200" preserveAspectRatio="none">
+      <path class="wave wave-1" d="M0,80 C240,140 480,20 720,80 C960,140 1200,20 1440,80 L1440,200 L0,200 Z"/>
+      <path class="wave wave-2" d="M0,110 C240,50 480,170 720,110 C960,50 1200,170 1440,110 L1440,200 L0,200 Z"/>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow">1830 N Bayshore Dr &middot; Downtown Miami</p>
+    <h1 class="hero-title">Train hard.<br>Recover harder.</h1>
+    <p class="hero-sub">A members' training club built around Miami's climate, not against it &mdash; indoor and outdoor sessions, a full sauna, and a pool to bring your heart rate back down.</p>
+    <div class="hero-actions">
+      <a href="#location" class="btn btn-primary btn-lg">Get membership info</a>
+      <a href="#gallery" class="btn btn-ghost btn-lg">See the club</a>
+    </div>
+
+    <ul class="hero-stats" role="list">
+      <li><span class="stat-num">Indoor</span><span class="stat-label">&amp; outdoor training</span></li>
+      <li><span class="stat-num">Sauna</span><span class="stat-label">full recovery suite</span></li>
+      <li><span class="stat-num">Pool</span><span class="stat-label">on-site &amp; open to members</span></li>
+    </ul>
+  </div>
+
+  <a href="#amenities" class="scroll-cue" aria-label="Scroll to amenities">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+  </a>
+</section>
+
+<!-- ============ INTRO STRIP ============ -->
+<section class="intro">
+  <div class="intro-inner">
+    <p class="intro-lede">Most gyms fight the Miami heat. We built around it &mdash; train outdoors when the weather calls for it, move inside when it doesn't, then let the sauna and pool do the rest. On-site and outdoor service options, full accessibility, and everything is included with membership.</p>
+  </div>
+</section>
+
+<!-- ============ AMENITIES STRIP (signature horizontal scroll) ============ -->
+<section class="amenities" id="amenities">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">What's included</p>
+    <h2>Three ways to train, one way to recover</h2>
+  </div>
+
+  <div class="strip" id="amenityStrip" tabindex="0" aria-label="Amenities, scroll horizontally">
+    <article class="strip-card" style="--card-img:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80');">
+      <div class="strip-card-media"></div>
+      <div class="strip-card-body">
+        <span class="strip-num">Indoor</span>
+        <h3>On-site training floor</h3>
+        <p>Full on-site service &mdash; work through your program on our indoor floor, climate controlled, any time of day.</p>
+      </div>
+    </article>
+
+    <article class="strip-card" style="--card-img:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80');">
+      <div class="strip-card-media"></div>
+      <div class="strip-card-body">
+        <span class="strip-num">Outdoor</span>
+        <h3>Outdoor sessions</h3>
+        <p>Outdoor service option for members who'd rather train under Miami sun than fluorescent light.</p>
+      </div>
+    </article>
+
+    <article class="strip-card" style="--card-img:url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80');">
+      <div class="strip-card-media"></div>
+      <div class="strip-card-body">
+        <span class="strip-num">Heat</span>
+        <h3>Sauna</h3>
+        <p>A full sauna offering for post-session recovery &mdash; sweat it out on your terms, not the class schedule's.</p>
+      </div>
+    </article>
+
+    <article class="strip-card" style="--card-img:url('https://images.unsplash.com/photo-1560090995-01632a28895b?auto=format&fit=crop&w=1200&q=80');">
+      <div class="strip-card-media"></div>
+      <div class="strip-card-body">
+        <span class="strip-num">Water</span>
+        <h3>Swimming pool</h3>
+        <p>On-site pool for members &mdash; cool down, swim laps, or just sit with your legs in the water after leg day.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="strip-progress" aria-hidden="true"><span id="stripProgressBar"></span></div>
+</section>
+
+<!-- ============ AMENITIES GRID ============ -->
+<section class="grid-section">
+  <div class="grid-inner">
+    <div class="grid-col">
+      <h3 class="grid-heading">Facilities &amp; comfort</h3>
+      <ul class="check-list">
+        <li>Showers</li>
+        <li>Gender-neutral toilets</li>
+        <li>Toilets</li>
+        <li>Free Wi-Fi</li>
+        <li>Swimming pool</li>
+        <li>Sauna</li>
+      </ul>
+    </div>
+    <div class="grid-col">
+      <h3 class="grid-heading">Accessibility</h3>
+      <ul class="check-list">
+        <li>Wheelchair-accessible car park</li>
+        <li>Wheelchair-accessible entrance</li>
+        <li>Wheelchair-accessible toilet</li>
+      </ul>
+    </div>
+    <div class="grid-col">
+      <h3 class="grid-heading">Service options</h3>
+      <ul class="check-list">
+        <li>On-site services</li>
+        <li>Outdoor services</li>
+        <li class="check-list-excluded">Online classes &mdash; not offered</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="section-head section-head-light">
+    <p class="eyebrow eyebrow-dark">Inside the club</p>
+    <h2>A look around Miami Strong</h2>
+  </div>
+
+  <div class="gallery-grid">
+    <figure class="gallery-item gallery-item-big">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=80" alt="Training floor with free weights and racks at Miami Strong" loading="lazy">
+      <figcaption>Training floor</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=900&q=80" alt="Dumbbell rack close up" loading="lazy">
+      <figcaption>Free weights</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80" alt="Wood-panelled sauna interior" loading="lazy">
+      <figcaption>Sauna</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1560090995-01632a28895b?auto=format&fit=crop&w=900&q=80" alt="Swimming pool at Miami Strong" loading="lazy">
+      <figcaption>Pool</figcaption>
+    </figure>
+    <figure class="gallery-item gallery-item-wide">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=80" alt="Outdoor training session under palm trees" loading="lazy">
+      <figcaption>Outdoor sessions</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ ACCESS / PLANNING ============ -->
+<section class="access" id="access">
+  <div class="access-inner">
+    <div class="access-copy">
+      <p class="eyebrow">Before you visit</p>
+      <h2>Built to be usable by everyone who walks &mdash; or rolls &mdash; in</h2>
+      <p class="access-text">Miami Strong is fully wheelchair accessible, from parking to the training floor. Membership is required for entry; here's what to expect before your first visit.</p>
+    </div>
+
+    <div class="access-cards">
+      <div class="access-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="4" r="2"/><path d="M19 13v-2a7 7 0 0 0-7-7"/><path d="M9 8l1 4h6l3 8"/><path d="M9 12l-3 8"/><circle cx="17" cy="19" r="2"/><circle cx="6" cy="19" r="2"/></svg>
+        <h3>Accessible car park</h3>
+        <p>Dedicated wheelchair-accessible parking directly on site.</p>
+      </div>
+      <div class="access-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        <h3>Accessible entrance</h3>
+        <p>Step-free entry from the street straight onto the floor.</p>
+      </div>
+      <div class="access-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+        <h3>Accessible toilet</h3>
+        <p>Wheelchair-accessible toilet facilities on site.</p>
+      </div>
+      <div class="access-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+        <h3>Membership required</h3>
+        <p>Entry is members-only &mdash; reach out below to get set up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAYMENTS ============ -->
+<section class="payments" id="payments">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">Membership &amp; payment</p>
+    <h2>Simple ways to pay, simple way to park</h2>
+  </div>
+
+  <div class="payments-inner">
+    <div class="pay-group">
+      <h3>Accepted payment methods</h3>
+      <ul class="pill-list">
+        <li>Credit cards</li>
+        <li>Debit cards</li>
+        <li>NFC mobile payments</li>
+      </ul>
+    </div>
+    <div class="pay-group">
+      <h3>Parking</h3>
+      <ul class="pill-list">
+        <li>On-site parking</li>
+        <li>Paid street parking nearby</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCATION / CONTACT ============ -->
+<section class="location" id="location">
+  <div class="location-inner">
+    <div class="location-copy">
+      <p class="eyebrow">Find us</p>
+      <h2>1830 N Bayshore Dr</h2>
+      <p class="location-text">Tucked into Edgewater on the edge of Downtown Miami, a few minutes from Biscayne Bay &mdash; easy to reach, easy to park.</p>
+
+      <dl class="location-details">
+        <div>
+          <dt>Address</dt>
+          <dd>1830 N Bayshore Dr CP-1<br>Miami, FL 33132, United States</dd>
+        </div>
+        <div>
+          <dt>Phone</dt>
+          <dd><a href="tel:+17867468112">+1 786-746-8112</a></dd>
+        </div>
+        <div>
+          <dt>Entry</dt>
+          <dd>Membership required</dd>
+        </div>
+      </dl>
+
+      <div class="location-actions">
+        <a class="btn btn-primary" href="tel:+17867468112">Call to join</a>
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=1830+N+Bayshore+Dr+CP-1+Miami+FL+33132" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+
+    <div class="location-map">
+      <iframe
+        title="Map showing Miami Strong location at 1830 N Bayshore Dr CP-1, Miami, FL 33132"
+        src="https://www.google.com/maps?q=1830+N+Bayshore+Dr+CP-1,+Miami,+FL+33132&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-word footer-brand-word">MIAMI<em>STRONG</em></span>
+      <p>Training, sauna &amp; pool club &middot; Downtown Miami</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <p>1830 N Bayshore Dr CP-1<br>Miami, FL 33132</p>
+      <p><a href="tel:+17867468112">+1 786-746-8112</a></p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Club</h4>
+      <a href="#amenities">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#access">Accessibility</a>
+      <a href="#payments">Payment &amp; parking</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Hours note</h4>
+      <p>Membership required for entry.<br>On-site &amp; outdoor sessions available.<br>Online classes not offered.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Miami Strong. All rights reserved.  <br>
+    
+    <br class="footer-credit">Designed by Somiee</br>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
